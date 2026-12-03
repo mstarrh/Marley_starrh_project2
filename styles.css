@@ -1,0 +1,59 @@
+.box1 {
+    padding: 50px;
+   width: fit-content;
+   background-color: rgb(173, 125, 133);
+   line-height: 20px;
+   width: 300px;
+   height: 420px;
+   border: 10px solid bisque;
+   position: relative;
+   left: 630px;
+   top: 150px;
+
+ 
+}
+.center-image{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.box2{
+    padding: 40px;
+    width: fit-content;
+    background-color: rgb(173, 125, 133);
+    line-height: 20px;
+    width: 300px;
+    border: 10px solid bisque;
+    position: relative;
+    bottom: 850px;
+    left: 80px;
+}
+
+.box3{
+    padding: 40px;
+    width: fit-content;
+    background-color: rgb(173, 125, 133);
+    line-height: 20px;
+    width: 300px;
+    height: 425px;
+    border: 10px solid bisque;
+    position: relative;
+    bottom: 340px;
+    left: 1200px;
+}
+.box4{
+    padding: 40px;
+    width: fit-content;
+    position: relative;
+    bottom: 730px;
+    left: 500px;
+}
+.box5{
+    padding: 40px;
+    width: fit-content;
+    position: relative;
+    bottom: 900px;
+    left: 25px;
+}
